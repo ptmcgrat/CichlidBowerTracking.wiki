@@ -7,7 +7,7 @@ Log in to global protect
 
 In bash terminal,
 	ssh [pi@130.XXX](mailto:pi@100.XXX).X.X
-[enter password] McGr@thP@ssword
+[enter password]
 screen -r
 
 In slack, 
