@@ -1,11 +1,10 @@
-Cd  -Instructions to reboot
+## Cd  -Instructions to reboot
 
 In google sheet, 
 Identity machine with problem
 
-Log in to global protect
-
-In bash terminal,
+1. Log in to global protect
+2. In bash terminal,
 	ssh [pi@130.XXX](mailto:pi@100.XXX).X.X
 [enter password]
 screen -r
