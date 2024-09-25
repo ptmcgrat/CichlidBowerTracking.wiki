@@ -5,9 +5,9 @@ Identity machine with problem
 
 1. Log in to global protect
 2. In bash terminal,
-	ssh [pi@130.XXX]
-	[enter password]
-	screen -r
+* 	ssh [pi@130.XXX]
+* 	[enter password]
+* 	screen -r
 3. In slack, 
 take screenshot and send to the mc-multi channel
 Send tank number and error type to mc-multi
