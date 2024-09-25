@@ -1,13 +1,14 @@
 ## Cd  -Instructions to reboot
 
-In google sheet, 
-Identity machine with problem
+In google sheet, identity machine with problem
 
-1. Log in to global protect
+1. Log in to the Georgia Tech VPN using Global Protect.
 2. In bash terminal,
+'''
 * ssh [pi@130.XXX]
 * [enter password]
 * screen -r
+'''
 3. In slack, 
 take screenshot and send to the mc-multi channel
 Send tank number and error type to mc-multi
