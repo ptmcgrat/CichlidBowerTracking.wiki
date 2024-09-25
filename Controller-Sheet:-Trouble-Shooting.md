@@ -5,7 +5,7 @@ Identity machine with problem
 
 1. Log in to global protect
 2. In bash terminal,
-* 	ssh [pi@130.XXX]
+* > 	ssh [pi@130.XXX]
 * 	[enter password]
 * 	screen -r
 3. In slack, 
