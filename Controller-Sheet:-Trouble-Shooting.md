@@ -5,7 +5,7 @@ Identity machine with problem
 
 1. Log in to global protect
 2. In bash terminal,
-	ssh [pi@130.XXX](mailto:pi@100.XXX).X.X
+	ssh [pi@130.XXX]
 [enter password]
 screen -r
 
